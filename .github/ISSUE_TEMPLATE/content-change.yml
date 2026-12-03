@@ -1,0 +1,30 @@
+name: 內容修改
+description: 網站上要新增或修改的文字、時間、地點
+title: "[內容] "
+labels: ["內容"]
+body:
+  - type: markdown
+    attributes:
+      value: 寫清楚要改哪一頁、改成什麼，接手的人才不用再回頭問。
+  - type: dropdown
+    id: page
+    attributes:
+      label: 哪一頁
+      options:
+        - 首頁（index.html）
+        - 報名說明（signup.html）
+        - README
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: 要改成什麼
+      placeholder: 例如：時間那一格加上服裝建議
+    validations:
+      required: true
+  - type: input
+    id: deadline
+    attributes:
+      label: 希望什麼時候前完成
+      placeholder: 例如：12/12
